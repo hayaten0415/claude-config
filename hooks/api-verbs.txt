@@ -1,0 +1,25 @@
+# API のパスに入れない動詞。api-path-check.sh と pr-overview の overview.py が読む（判断を1か所に置くため）。
+# 名詞としても使う語（search・upload・export・import・login など）は、止めすぎになるので入れない。
+list
+create
+update
+delete
+remove
+add
+get
+set
+edit
+fetch
+generate
+check
+send
+save
+load
+make
+change
+toggle
+refresh
+sync
+validate
+execute
+run
